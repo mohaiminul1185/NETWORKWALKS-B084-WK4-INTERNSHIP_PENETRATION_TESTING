@@ -109,7 +109,7 @@ This repository documents an academic and cybersecurity **training** exercise. N
 
 
 
- LinkedIn:
+ LinkedIn: https://lnkd.in/p/gqQzJbPt
  
  GitHub: https://github.com/mohaiminul1185/NETWORKWALKS-B084-WK4-INTERNSHIP_PENETRATION_TESTING/tree/main
 
